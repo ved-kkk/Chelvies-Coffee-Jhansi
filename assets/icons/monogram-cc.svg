@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 76" fill="none">
+  <circle cx="38" cy="38" r="35" stroke="#f2ecd9" stroke-width="1" opacity="0.65"/>
+  <circle cx="38" cy="38" r="30.5" stroke="#f2ecd9" stroke-width="0.6" stroke-dasharray="2 3" opacity="0.45"/>
+  <text x="38" y="45" text-anchor="middle" fill="#f2ecd9" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" letter-spacing="1">CC</text>
+</svg>

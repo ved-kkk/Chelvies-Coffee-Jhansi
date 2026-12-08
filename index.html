@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chelvies Coffee | Jhansi — A Specialty Coffee House &amp; Native French Bakery</title>
+  <meta name="description" content="Chelvies Coffee in Civil Lines, Jhansi. Specialty hot and cold coffee, Cranberry Coffee Punch, Native French Bakery, Italian &amp; Continental café food. Open daily 11:00 AM to 12:00 AM." />
+  <meta property="og:title" content="Chelvies Coffee | Jhansi — A Specialty Coffee House &amp; Native French Bakery" />
+  <meta property="og:description" content="Warm, cosy specialty coffee house and French bakery at Rameshwaram Corporate Tower, Civil Lines, Jhansi. Rated 4.7★ from 529 Google reviews." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to Content</a>
+
+  <!-- Dismissible Crimson Announcement Strip (Exact Flora Café Signature) -->
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Café announcement">
+    <p>open daily 11 am – 12 am · civil lines, jhansi · cranberry coffee punch &amp; fresh bakes</p>
+    <button type="button" class="announcement-bar__close" id="announcement-close" aria-label="Close announcement">×</button>
+  </div>
+
+  <!-- 3-Zone Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="site-container site-header__inner">
+      <a href="index.html" class="brand-lockup" aria-label="Chelvies Coffee Jhansi Home">
+        <span class="brand-wordmark">Chelvies Coffee</span>
+        <span class="brand-tagline">A Specialty Coffee House · Civil Lines, Jhansi</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="pages/menu.html" class="site-nav__link">Menu</a>
+        <a href="pages/about.html" class="site-nav__link">Story</a>
+        <a href="pages/gallery.html" class="site-nav__link">Gallery</a>
+        <a href="pages/reserve.html" class="site-nav__link">Reserve</a>
+        <a href="#visit" class="site-nav__link">Visit</a>
+        <a href="https://www.instagram.com/chelviescoffee.jhansi/" target="_blank" rel="noopener noreferrer" class="site-nav__link">Instagram</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="pages/menu.html" class="header-action-btn header-action-btn--desktop-only">Order</a>
+        <button type="button" class="header-action-btn" data-open-bag aria-label="Open order bag">
+          <span>Bag [<span data-bag-count>0</span>]</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span class="mobile-toggle__line"></span>
+          <span class="mobile-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-drawer__links" aria-label="Mobile menu links">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="pages/menu.html" class="mobile-drawer__link">Menu &amp; Order Online</a>
+      <a href="pages/about.html" class="mobile-drawer__link">Our Story</a>
+      <a href="pages/gallery.html" class="mobile-drawer__link">Café Gallery</a>
+      <a href="pages/reserve.html" class="mobile-drawer__link">Reserve a Table</a>
+      <a href="#visit" class="mobile-drawer__link">Hours &amp; Map</a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <p>1st Floor, Rameshwaram Corporate Tower, Civil Lines, Jhansi</p>
+      <p>Daily 11:00 AM – 12:00 AM · 063070 35623</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- SECTION 1: Full-Bleed Framed Hero Slideshow -->
+    <section class="hero-section" aria-label="Chelvies Coffee Jhansi ambience">
+      <div class="site-container">
+        <div class="hero-frame" id="hero-slideshow">
+          <figure class="hero-slide is-active" data-caption="Arched floral alcove &amp; marigold garlands · Civil Lines, Jhansi">
+            <img src="assets/images/hero-interior.jpg" alt="Warm sunlit interior of Chelvies Coffee Jhansi featuring an arched alcove with black-and-white floral wall art and marigold garlands" />
+          </figure>
+          <figure class="hero-slide hero-slide--terrace" data-caption="Green terrace seating under evening lights · Open until 12:00 AM" aria-hidden="true">
+            <img src="assets/images/hero-terrace.jpg" alt="Lush green terrace-style seating area with potted palms and glowing Edison string lights at golden hour" />
+          </figure>
+          <figure class="hero-slide" data-caption="Native French bakery, Italian plates &amp; specialty pours" aria-hidden="true">
+            <img src="assets/images/cafe-food.jpg" alt="Artisan grilled sourdough cheese sandwich, burnt garlic pesto pizza, mushroom tacos, and iced Biscoff lattes on a warm oak café table" />
+          </figure>
+
+          <div class="hero-controls">
+            <span class="hero-caption" id="hero-caption">Arched floral alcove &amp; marigold garlands · Civil Lines, Jhansi</span>
+            <div class="hero-nav-group">
+              <button type="button" class="hero-arrow" id="hero-prev" aria-label="Previous hero photo">←</button>
+              <div class="hero-dot-list" role="group" aria-label="Hero slides">
+                <button type="button" class="hero-dot is-active" aria-label="Slide 1: Interior" aria-pressed="true"></button>
+                <button type="button" class="hero-dot" aria-label="Slide 2: Green Terrace" aria-pressed="false"></button>
+                <button type="button" class="hero-dot" aria-label="Slide 3: Café Table" aria-pressed="false"></button>
+              </div>
+              <button type="button" class="hero-arrow" id="hero-next" aria-label="Next hero photo">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Editorial Intro Split (Exact Flora Café Typography & Rhythm) -->
+    <section class="intro-section reveal" id="story">
+      <div class="site-container">
+        <div class="intro-grid">
+          <div class="intro-left">
+            <h1 class="editorial-h1">More than just your Civil Lines café</h1>
+            <p class="intro-proof">4.7 ★ from 529 Google reviews · ₹400–₹1,200 per person · Daily 11 AM – 12 AM</p>
+          </div>
+          <div class="intro-right">
+            <p class="editorial-body">
+              Chelvies Coffee | Jhansi brings together <em>A Specialty Coffee House</em> and a <em>Native French Bakery</em> inside a warm, playful space designed to feel like the office of your dreams. From ruby Cranberry Coffee Punch and bold Coffee On The Rocks to crisp sourdough melts and warm croissants, we are the neighbourhood living room Jhansi had been waiting for.
+            </p>
+            <div class="intro-actions">
+              <a href="pages/about.html" class="stamp-btn">Discover Chelvies</a>
+              <a href="pages/reserve.html" class="stamp-btn stamp-btn--outline">Reserve a Table</a>
+            </div>
+          </div>
+        </div>
+        <div class="intro-doodle-row">
+          <img src="assets/icons/doodle-marigold-cup.svg" alt="" class="doodle-accent" aria-hidden="true" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <img src="assets/icons/divider-wave.svg" alt="" />
+    </div>
+
+    <!-- SECTION 3: Explore Our Menu (3-Column Photo + 2x2 Editorial Price Tables) -->
+    <section class="menu-section reveal" id="menu">
+      <div class="site-container">
+        <div class="menu-editorial-grid">
+          <!-- Left Column: Intro + Vertical Drink Photography -->
+          <div class="menu-intro-col">
+            <h2 class="editorial-h3">Explore Our Menu</h2>
+            <p class="editorial-body">
+              Specialty hot &amp; cold coffees, fresh French patisserie, and a full veg &amp; non-veg Italian and Continental kitchen — crafted for unhurried afternoons and midnight conversations.
+            </p>
+            <figure class="photo-frame menu-photo">
+              <img src="assets/images/cranberry-coffee.jpg" alt="Cranberry Coffee Punch with citrus garnish beside Coffee On The Rocks on a warm timber table" />
+            </figure>
+          </div>
+
+          <!-- Middle Column: Signature Cold Coffees + Native French Bakery -->
+          <div class="menu-board-col">
+            <table class="menu-table">
+              <thead>
+                <tr>
+                  <th>Signature Cold Coffees</th>
+                  <th aria-label="Price"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Cranberry Coffee Punch</span>
+                    <span class="menu-item-note">house signature · espresso float over ruby cranberry &amp; citrus</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹310</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="cranberry-coffee-punch" aria-label="Add Cranberry Coffee Punch to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Coffee On The Rocks</span>
+                    <span class="menu-item-note">double espresso poured crisp over crystal ice</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹250</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="coffee-on-the-rocks" aria-label="Add Coffee On The Rocks to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Biscoff Iced Latte</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹290</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="biscoff-iced-latte" aria-label="Add Biscoff Iced Latte to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Tiramisu Iced Latte</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹300</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="tiramisu-iced-latte" aria-label="Add Tiramisu Iced Latte to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Salted Caramel Iced Latte</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹340</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="salted-caramel-iced-latte" aria-label="Add Salted Caramel Iced Latte to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Thandai Cold Brew</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹290</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="thandai-cold-brew" aria-label="Add Thandai Cold Brew to bag">+ Add</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <table class="menu-table">
+              <thead>
+                <tr>
+                  <th>Native French Bakery</th>
+                  <th aria-label="Price"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Classic Butter Croissant</span>
+                    <span class="menu-item-note">flaky hand-laminated pastry baked warm</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹230</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="butter-croissant" aria-label="Add Classic Butter Croissant to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Pain au Chocolat</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹250</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="pain-au-chocolat" aria-label="Add Pain au Chocolat to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Warm Walnut Pie</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹350</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="warm-walnut-pie" aria-label="Add Warm Walnut Pie to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Biscoff Baked Cheesecake</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹360</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="biscoff-cheesecake" aria-label="Add Biscoff Baked Cheesecake to bag">+ Add</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Right Column: Hot Brews & Classics + Café Kitchen -->
+          <div class="menu-board-col">
+            <table class="menu-table">
+              <thead>
+                <tr>
+                  <th>Hot Brews &amp; Classics</th>
+                  <th aria-label="Price"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Double Espresso</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹170</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="double-espresso" aria-label="Add Double Espresso to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Americano</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹210</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="americano" aria-label="Add Americano to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Cortado</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹220</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="cortado" aria-label="Add Cortado to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Cappuccino</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹240</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="cappuccino" aria-label="Add Cappuccino to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Cafe Latte</span>
+                    <span class="menu-item-note">oat, almond or whole milk on request</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹260</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="cafe-latte" aria-label="Add Cafe Latte to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Hot Chocolate w/ Marshmallow</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹280</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="hot-chocolate-marshmallow" aria-label="Add Hot Chocolate with Marshmallow to bag">+ Add</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <table class="menu-table">
+              <thead>
+                <tr>
+                  <th>Café Kitchen (Veg &amp; Non-Veg)</th>
+                  <th aria-label="Price"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Grilled Bombay Masala Cheese</span>
+                    <span class="menu-item-note">artisan sourdough toast · veg</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹400</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="bombay-masala-sandwich" aria-label="Add Grilled Bombay Masala Cheese to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Burnt Garlic Pesto Pizza</span>
+                    <span class="menu-item-note">hand-stretched crust &amp; fresh basil · veg</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹650</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="burnt-garlic-pesto-pizza" aria-label="Add Burnt Garlic Pesto Pizza to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Spaghetti Aglio Olio</span>
+                    <span class="menu-item-note">italian classic · veg</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹580</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="aglio-olio-pasta" aria-label="Add Spaghetti Aglio Olio to bag">+ Add</button>
+                  </td>
+                </tr>
+                <tr class="menu-item-row">
+                  <td>
+                    <span class="menu-item-name">Smoked Chicken Sourdough Melt</span>
+                    <span class="menu-item-note">served with golden fries · non-veg</span>
+                  </td>
+                  <td class="menu-item-price-cell">
+                    <span class="menu-item-price">₹490</span>
+                    <button type="button" class="menu-quick-add" data-add-to-bag="smoked-chicken-sourdough" aria-label="Add Smoked Chicken Sourdough Melt to bag">+ Add</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="menu-footer-row">
+          <div class="intro-actions">
+            <a href="pages/menu.html" class="stamp-btn">Full Menu &amp; Order Online</a>
+            <a href="https://www.zomato.com/jhansi/chelvies-coffee-civil-lines" target="_blank" rel="noopener noreferrer" class="stamp-btn stamp-btn--outline">Order on Zomato</a>
+          </div>
+          <img src="assets/icons/doodle-croissant-cup.svg" alt="" class="doodle-accent doodle-accent--wide" aria-hidden="true" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <img src="assets/icons/divider-wave.svg" alt="" />
+    </div>
+
+    <!-- SECTION 4: Full-Width Editorial Feature Banner (Mirrors Flora Fridays) -->
+    <section class="feature-banner-section reveal" aria-label="Evenings at Chelvies Coffee Jhansi">
+      <div class="site-container">
+        <div class="feature-banner">
+          <img src="assets/images/hero-terrace.jpg" alt="Green terrace seating at Chelvies Coffee Jhansi glowing under warm Edison string lights at sunset" class="feature-banner__img" />
+          <div class="feature-banner__scrim" aria-hidden="true"></div>
+          <div class="feature-banner__content">
+            <h2 class="editorial-h2">Evenings at Chelvies</h2>
+            <p class="kicker-grotesk">Daily 11:00 AM – 12:00 AM · Lively Evenings 4 PM – 11 PM</p>
+            <p class="editorial-body">
+              When Civil Lines cools down after four, our green terrace comes alive under warm Edison lights. Pull up a cane chair with friends, colleagues, or someone special — linger over late-night espresso, wood-fired pesto pizza, and warm croissants right up until midnight.
+            </p>
+            <div>
+              <a href="pages/reserve.html" class="stamp-btn stamp-btn--cream">Book Evening Table</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <img src="assets/icons/divider-wave.svg" alt="" />
+    </div>
+
+    <!-- SECTION 5: Asymmetric Reserve-a-Table Split (Mirrors Mat & Matcha Event Split) -->
+    <section class="reserve-split-section reveal" id="reserve">
+      <div class="site-container">
+        <div class="reserve-split-grid">
+          <div class="reserve-visual">
+            <figure class="photo-frame">
+              <img src="assets/images/alcove-corner.jpg" alt="Cozy sunlit arched floral alcove corner with caramel banquette, cappuccino, and fresh butter croissant" />
+            </figure>
+          </div>
+
+          <div class="reserve-copy-col">
+            <p class="kicker-grotesk">Table Reservations · Civil Lines, Jhansi</p>
+            <h2 class="editorial-h2">Save Your Corner</h2>
+            <p class="editorial-body">
+              Evenings between 4 PM and 11 PM fill quickly. Reserve your spot in our black-and-white floral alcove, the lush green terrace, or a quiet work table. Walk-ins are always welcome, and group tables can also be booked directly on <strong>063070 35623</strong>.
+            </p>
+
+            <form class="editorial-form" data-reserve-form novalidate aria-label="Quick table reservation form">
+              <div class="form-field">
+                <label class="form-label" for="home-res-name">Full Name</label>
+                <input class="form-input" id="home-res-name" name="name" type="text" placeholder="Your name" required />
+                <span class="form-error" data-error-for="name"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-res-phone">Phone Number</label>
+                <input class="form-input" id="home-res-phone" name="phone" type="tel" placeholder="10-digit mobile" required />
+                <span class="form-error" data-error-for="phone"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-res-date">Date</label>
+                <input class="form-input" id="home-res-date" name="date" type="date" required />
+                <span class="form-error" data-error-for="date"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-res-time">Time Slot</label>
+                <select class="form-select" id="home-res-time" name="time" required>
+                  <option value="11:30 AM">11:30 AM (Morning Bake)</option>
+                  <option value="01:30 PM">01:30 PM (Lunch &amp; Work)</option>
+                  <option value="04:30 PM" selected>04:30 PM (Golden Hour)</option>
+                  <option value="06:30 PM">06:30 PM (Evening Rush)</option>
+                  <option value="08:30 PM">08:30 PM (Dinner &amp; Coffee)</option>
+                  <option value="10:30 PM">10:30 PM (Late Night)</option>
+                </select>
+                <span class="form-error" data-error-for="time"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-res-guests">Guests</label>
+                <select class="form-select" id="home-res-guests" name="guests">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8+ Group</option>
+                </select>
+                <span class="form-error" data-error-for="guests"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-res-seating">Preferred Zone</label>
+                <select class="form-select" id="home-res-seating" name="seating">
+                  <option value="Arched Floral Alcove">Arched Floral Alcove</option>
+                  <option value="Green Terrace Seating">Green Terrace Seating</option>
+                  <option value="Indoor Work &amp; Coffee Table">Indoor Work &amp; Coffee Table</option>
+                </select>
+              </div>
+              <div class="form-field form-field--full">
+                <div class="intro-actions">
+                  <button type="submit" class="stamp-btn stamp-btn--lg">Confirm Reservation</button>
+                  <a href="pages/reserve.html" class="stamp-btn stamp-btn--outline stamp-btn--lg">Full Booking Details</a>
+                </div>
+              </div>
+            </form>
+
+            <div class="booking-confirmation" data-reserve-confirmation role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <img src="assets/icons/divider-wave.svg" alt="" />
+    </div>
+
+    <!-- SECTION 6: Horizontal Editorial Gallery Carousel (Mirrors Flora Merch Carousel) -->
+    <section class="carousel-section reveal" id="gallery">
+      <div class="site-container">
+        <div class="section-bar">
+          <h2 class="editorial-h3">Inside Chelvies</h2>
+          <div class="carousel-controls-row">
+            <button type="button" class="carousel-arrow" id="carousel-prev" aria-label="Scroll gallery left">←</button>
+            <button type="button" class="carousel-arrow" id="carousel-next" aria-label="Scroll gallery right">→</button>
+            <a href="pages/gallery.html" class="stamp-btn">View All Photos</a>
+          </div>
+        </div>
+
+        <div class="carousel-track" id="home-gallery-track">
+          <article class="gallery-card" data-gallery-cat="interior">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="arched-alcove" aria-label="View The Floral Arch and Marigolds">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/hero-interior.jpg" alt="Arched alcove with black-and-white floral wall art and orange marigold garlands" />
+              </div>
+              <h3 class="gallery-card__title">The Floral Arch &amp; Marigolds</h3>
+              <p class="gallery-card__desc">Hand-drawn monochrome botanicals &amp; warm garlands framing our main coffee room</p>
+            </button>
+          </article>
+
+          <article class="gallery-card" data-gallery-cat="drinks">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="cranberry-punch" aria-label="View Cranberry Punch and On The Rocks">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/cranberry-coffee.jpg" alt="Cranberry Coffee Punch and Coffee On The Rocks in golden sunlight" />
+              </div>
+              <h3 class="gallery-card__title">Cranberry Punch &amp; On The Rocks</h3>
+              <p class="gallery-card__desc">Warm orange citrus glow layered over cold-pulled single-origin espresso</p>
+            </button>
+          </article>
+
+          <article class="gallery-card" data-gallery-cat="terrace">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="green-terrace" aria-label="View Evening Green Terrace">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/hero-terrace.jpg" alt="Lush green terrace café seating under string lights" />
+              </div>
+              <h3 class="gallery-card__title">Evening Green Terrace</h3>
+              <p class="gallery-card__desc">Potted palms, trailing vines, and breezy evening tables open till midnight</p>
+            </button>
+          </article>
+
+          <article class="gallery-card" data-gallery-cat="bakery">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="french-bakery-spread" aria-label="View Native French Bakery Counter">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/french-bakery.jpg" alt="Flaky golden butter croissants, pain au chocolat, and walnut pie" />
+              </div>
+              <h3 class="gallery-card__title">Native French Bakery</h3>
+              <p class="gallery-card__desc">Golden butter croissants, pain au chocolat, and warm walnut pie daily</p>
+            </button>
+          </article>
+
+          <article class="gallery-card" data-gallery-cat="interior">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="sunlit-nook" aria-label="View The Sunlit Alcove Corner">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/alcove-corner.jpg" alt="Caramel leather banquette inside a sunlit floral alcove" />
+              </div>
+              <h3 class="gallery-card__title">The Sunlit Alcove Nook</h3>
+              <p class="gallery-card__desc">Your favourite quiet nook for remote work, reading, or unhurried catch-ups</p>
+            </button>
+          </article>
+
+          <article class="gallery-card" data-gallery-cat="bakery">
+            <button type="button" class="gallery-card__trigger" data-lightbox-id="kitchen-spread" aria-label="View Civil Lines Table Spread">
+              <div class="photo-frame gallery-card__media">
+                <img src="assets/images/cafe-food.jpg" alt="Sourdough cheese sandwich, pesto pizza, mushroom tacos, and iced Biscoff lattes" />
+              </div>
+              <h3 class="gallery-card__title">The Civil Lines Spread</h3>
+              <p class="gallery-card__desc">Italian, Continental &amp; café plates crafted for sharing across the table</p>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true">
+      <img src="assets/icons/divider-wave.svg" alt="" />
+    </div>
+
+    <!-- SECTION 7: Visit Us, Map, Order Online & Story Cards (Mirrors The Daily Pour 3-Column Split) -->
+    <section class="visit-section reveal" id="visit">
+      <div class="site-container">
+        <div class="visit-grid">
+          <!-- Column 1: Address, Hours, Parking, Contact & Sketch -->
+          <div class="visit-info-col">
+            <h2 class="editorial-h3">Find Us in Jhansi</h2>
+            <p class="editorial-body">
+              Tucked on the first floor in Civil Lines near Manik Chowk — come for the morning bake, stay for the evening buzz.
+            </p>
+
+            <div class="visit-detail-list">
+              <div class="visit-detail-item">
+                <span class="mono-label">Location</span>
+                <span class="editorial-body">1st Floor, Rameshwaram Corporate Tower, Commercial Block, Opposite Indian Bank, Civil Lines, Jhansi</span>
+              </div>
+              <div class="visit-detail-item">
+                <span class="mono-label">Opening Hours</span>
+                <span class="editorial-body">Daily · 11:00 AM – 12:00 AM (Peak evenings 4 PM – 11 PM)</span>
+              </div>
+              <div class="visit-detail-item">
+                <span class="mono-label">Phone &amp; Parking Note</span>
+                <span class="editorial-body">
+                  <a href="tel:+916307035623" style="text-decoration:underline;text-underline-offset:3px;">063070 35623</a> · Parking is not available at the tower (nearby street parking applies).
+                </span>
+              </div>
+            </div>
+
+            <div class="visit-cta-stack">
+              <a href="https://www.google.com/maps/search/?api=1&query=Chelvies+Coffee+Rameshwaram+Corporate+Tower+Civil+Lines+Jhansi" target="_blank" rel="noopener noreferrer" class="stamp-btn">Get Directions</a>
+              <a href="https://www.zomato.com/jhansi/chelvies-coffee-civil-lines" target="_blank" rel="noopener noreferrer" class="stamp-btn stamp-btn--outline">Order on Zomato</a>
+            </div>
+
+            <div style="margin-top:12px;">
+              <img src="assets/icons/doodle-bistro-table.svg" alt="" class="doodle-accent doodle-accent--wide" aria-hidden="true" />
+            </div>
+          </div>
+
+          <!-- Column 2: Interactive Civil Lines Map Card -->
+          <article class="editorial-card">
+            <iframe
+              class="map-embed-frame"
+              title="Map showing Chelvies Coffee in Civil Lines near Manik Chowk, Jhansi"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=78.5560%2C25.4380%2C78.5820%2C25.4580&amp;layer=mapnik&amp;marker=25.4484%2C78.5685">
+            </iframe>
+            <div class="editorial-card__header">
+              <h3 class="editorial-card__title">Civil Lines, Near Manik Chowk</h3>
+              <span class="editorial-card__tag">Directions</span>
+            </div>
+            <p class="editorial-body">
+              Directly opposite Indian Bank in the Commercial Block of Rameshwaram Corporate Tower. Step up to the 1st Floor for fresh brews and terrace views.
+            </p>
+            <div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Chelvies+Coffee+Rameshwaram+Corporate+Tower+Civil+Lines+Jhansi" target="_blank" rel="noopener noreferrer" class="stamp-btn">Open in Maps</a>
+            </div>
+          </article>
+
+          <!-- Column 3: Brand Story & Reviews Card -->
+          <article class="editorial-card">
+            <div class="photo-frame editorial-card__media">
+              <img src="assets/images/french-bakery.jpg" alt="Fresh croissants, walnut pie, and specialty coffee cups on the Chelvies counter" loading="lazy" />
+            </div>
+            <div class="editorial-card__header">
+              <h3 class="editorial-card__title">The Office of Your Dreams</h3>
+              <span class="editorial-card__tag">4.7 ★ · 529 Reviews</span>
+            </div>
+            <p class="editorial-body">
+              Guests call Chelvies the café Jhansi had long been missing — pairing warm community energy with serious coffee craft and unhurried French bakery plates.
+            </p>
+            <div>
+              <a href="pages/about.html" class="stamp-btn">Read Our Story</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dual-Band Oxblood & Crimson Footer (Exact Flora Café Structure) -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="site-container">
+        <div class="footer-grid">
+          <!-- Column 1: Newsletter -->
+          <div>
+            <p class="footer-newsletter-copy">
+              Join our mailing list and be the first to know about seasonal pours, fresh bakes, and Civil Lines evenings.
+            </p>
+            <form class="footer-newsletter-form" id="footer-newsletter-form" novalidate>
+              <label for="footer-newsletter-email" class="sr-only">Email Address</label>
+              <input type="email" id="footer-newsletter-email" class="footer-newsletter-input" placeholder="Email Address" required />
+              <button type="submit" class="footer-newsletter-submit">Submit</button>
+            </form>
+            <p class="footer-newsletter-msg" id="footer-newsletter-msg" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Column 2: Contact -->
+          <div>
+            <span class="footer-col-label">Contact</span>
+            <p class="footer-contact-text">
+              1st Floor, Rameshwaram Corporate Tower<br />
+              Commercial Block, Opposite Indian Bank<br />
+              Civil Lines, Jhansi (Near Manik Chowk)<br />
+              Daily 11:00 AM – 12:00 AM<br />
+              <a href="tel:+916307035623" class="footer-link">063070 35623</a>
+            </p>
+            <div class="footer-link-list" style="margin-top:14px;">
+              <a href="https://www.instagram.com/chelviescoffee.jhansi/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
+              <a href="https://www.zomato.com/jhansi/chelvies-coffee-civil-lines" target="_blank" rel="noopener noreferrer" class="footer-link">Zomato</a>
+            </div>
+          </div>
+
+          <!-- Column 3: Site Map -->
+          <div>
+            <span class="footer-col-label">Site Map</span>
+            <ul class="footer-link-list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="pages/menu.html" class="footer-link">Menu &amp; Order</a></li>
+              <li><a href="pages/about.html" class="footer-link">Our Story</a></li>
+              <li><a href="pages/gallery.html" class="footer-link">Gallery</a></li>
+              <li><a href="pages/reserve.html" class="footer-link">Reserve a Table</a></li>
+              <li><a href="#visit" class="footer-link">Hours &amp; Map</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom-row">
+          <a href="#top" class="back-to-top" data-back-to-top aria-label="Back to top">
+            <span class="back-to-top__text" aria-hidden="true">Back to Top</span>
+            <img src="assets/icons/doodle-back-to-top.svg" alt="" class="back-to-top__art" aria-hidden="true" />
+          </a>
+          <img src="assets/icons/monogram-cc.svg" alt="Chelvies Coffee Jhansi monogram" class="footer-monogram" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      Copyright Chelvies Coffee | Jhansi 2026 · Civil Lines, Jhansi · A Specialty Coffee House &amp; Native French Bakery
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="order-drawer" id="order-drawer" aria-hidden="true" aria-label="Order bag">
+    <div class="order-drawer__head">
+      <h2 class="editorial-h3">Your Order Bag</h2>
+      <button type="button" class="stamp-btn stamp-btn--outline" data-close-bag aria-label="Close order bag">Close</button>
+    </div>
+    <div class="order-drawer__body">
+      <div id="order-bag-empty">
+        <p class="editorial-body">Your order bag is currently empty. Add coffees, croissants, or café plates from our menu for fast Civil Lines counter pickup or dine-in pre-order.</p>
+        <div style="margin-top:16px;">
+          <a href="pages/menu.html" class="stamp-btn">Browse Full Menu</a>
+        </div>
+      </div>
+      <div id="order-bag-items"></div>
+      <div class="booking-confirmation" id="bag-order-receipt" role="status" aria-live="polite"></div>
+    </div>
+    <div class="order-drawer__foot">
+      <div id="order-bag-summary" hidden>
+        <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+          <span class="mono-label">Subtotal</span>
+          <span class="menu-item-price" id="bag-subtotal">₹0</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+          <span class="mono-label">GST (5%)</span>
+          <span class="menu-item-price" id="bag-gst">₹0</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding-top:8px;border-top:1px solid var(--border-hairline);">
+          <span class="kicker-grotesk">Total</span>
+          <span class="kicker-grotesk tabular-nums" id="bag-total">₹0</span>
+        </div>
+      </div>
+      <form id="bag-checkout-form" hidden novalidate style="display:flex;flex-direction:column;gap:10px;">
+        <input type="text" id="bag-customer-name" class="form-input" placeholder="Your Name" aria-label="Your Name" required />
+        <input type="tel" id="bag-customer-phone" class="form-input" placeholder="10-Digit Mobile Number" aria-label="Mobile Number" required />
+        <select id="bag-fulfillment-mode" class="form-select" aria-label="Order Mode">
+          <option value="Counter Pickup">Counter Pickup (Civil Lines)</option>
+          <option value="Dine-In Pre-Order">Dine-In Pre-Order</option>
+        </select>
+        <span class="form-error" id="bag-checkout-error"></span>
+        <button type="submit" class="stamp-btn stamp-btn--lg" style="width:100%;">Place Pickup Order</button>
+      </form>
+      <a href="https://www.zomato.com/jhansi/chelvies-coffee-civil-lines" target="_blank" rel="noopener noreferrer" class="mono-label" style="text-align:center;text-decoration:underline;text-underline-offset:4px;">
+        Prefer delivery? Order via Zomato →
+      </a>
+    </div>
+  </aside>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox-modal" id="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <h3 class="editorial-h3" id="lightbox-title">Gallery Photo</h3>
+        <button type="button" class="stamp-btn stamp-btn--outline" id="lightbox-close" aria-label="Close photo lightbox">Close</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="assets/images/hero-interior.jpg" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <p class="editorial-body" id="lightbox-caption"></p>
+        <div class="carousel-controls-row">
+          <button type="button" class="carousel-arrow" id="lightbox-prev" aria-label="Previous gallery photo">←</button>
+          <button type="button" class="carousel-arrow" id="lightbox-next" aria-label="Next gallery photo">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/reserve.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reserve a Table &amp; Contact — Chelvies Coffee | Jhansi</title>
+  <meta name="description" content="Reserve a table at Chelvies Coffee, 1st Floor, Rameshwaram Corporate Tower, Civil Lines, Jhansi. Open daily 11:00 AM to 12:00 AM. Call 063070 35623." />
+  <meta property="og:title" content="Reserve a Table &amp; Contact — Chelvies Coffee | Jhansi" />
+  <meta property="og:description" content="Book your table in the arched floral alcove or green terrace at Chelvies Coffee Jhansi." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to Content</a>
+
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Café announcement">
+    <p>evenings 4 pm – 11 pm fill quickly · reserve ahead or call 063070 35623</p>
+    <button type="button" class="announcement-bar__close" id="announcement-close" aria-label="Close announcement">×</button>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="site-container site-header__inner">
+      <a href="../index.html" class="brand-lockup" aria-label="Chelvies Coffee Jhansi Home">
+        <span class="brand-wordmark">Chelvies Coffee</span>
+        <span class="brand-tagline">A Specialty Coffee House · Civil Lines, Jhansi</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="menu.html" class="site-nav__link">Menu</a>
+        <a href="about.html" class="site-nav__link">Story</a>
+        <a href="gallery.html" class="site-nav__link">Gallery</a>
+        <a href="reserve.html" class="site-nav__link is-current">Reserve</a>
+        <a href="../index.html#visit" class="site-nav__link">Visit</a>
+        <a href="https://www.instagram.com/chelviescoffee.jhansi/" target="_blank" rel="noopener noreferrer" class="site-nav__link">Instagram</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="header-action-btn" data-open-bag aria-label="Open order bag">
+          <span>Bag [<span data-bag-count>0</span>]</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span class="mobile-toggle__line"></span>
+          <span class="mobile-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <nav class="mobile-drawer__links" aria-label="Mobile menu links">
+      <a href="../index.html" class="mobile-drawer__link">Home</a>
+      <a href="menu.html" class="mobile-drawer__link">Menu &amp; Order Online</a>
+      <a href="about.html" class="mobile-drawer__link">Our Story</a>
+      <a href="gallery.html" class="mobile-drawer__link">Café Gallery</a>
+      <a href="reserve.html" class="mobile-drawer__link">Reserve a Table</a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <p>1st Floor, Rameshwaram Corporate Tower, Civil Lines, Jhansi</p>
+      <p>Daily 11:00 AM – 12:00 AM · 063070 35623</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="site-container">
+        <div class="reserve-split-grid">
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <p class="kicker-grotesk">Table Bookings &amp; Contact</p>
+            <h1 class="editorial-h1">Reserve Your Table</h1>
+            <p class="editorial-body">
+              Planning an evening coffee catch-up, date night, or team work session? Reserve a table below — bookings are held for 15 minutes past your chosen time slot.
+            </p>
+
+            <form class="editorial-form" data-reserve-form novalidate aria-label="Table reservation form">
+              <div class="form-field">
+                <label class="form-label" for="res-name">Full Name</label>
+                <input class="form-input" id="res-name" name="name" type="text" placeholder="Your full name" required />
+                <span class="form-error" data-error-for="name"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="res-phone">Mobile Number</label>
+                <input class="form-input" id="res-phone" name="phone" type="tel" placeholder="10-digit mobile" required />
+                <span class="form-error" data-error-for="phone"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="res-date">Date</label>
+                <input class="form-input" id="res-date" name="date" type="date" required />
+                <span class="form-error" data-error-for="date"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="res-time">Time Slot</label>
+                <select class="form-select" id="res-time" name="time" required>
+                  <option value="11:30 AM">11:30 AM</option>
+                  <option value="01:00 PM">01:00 PM</option>
+                  <option value="03:00 PM">03:00 PM</option>
+                  <option value="05:00 PM" selected>05:00 PM (Peak Hours)</option>
+                  <option value="07:00 PM">07:00 PM (Peak Hours)</option>
+                  <option value="09:00 PM">09:00 PM</option>
+                  <option value="10:30 PM">10:30 PM (Late Night)</option>
+                </select>
+                <span class="form-error" data-error-for="time"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="res-guests">Party Size</label>
+                <select class="form-select" id="res-guests" name="guests">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                  <option value="10">10 Guests</option>
+                </select>
+                <span class="form-error" data-error-for="guests"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="res-seating">Seating Zone</label>
+                <select class="form-select" id="res-seating" name="seating">
+                  <option value="Arched Floral Alcove">Arched Floral Alcove</option>
+                  <option value="Green Terrace Seating">Green Terrace Seating</option>
+                  <option value="Indoor Work &amp; Coffee Table">Indoor Work &amp; Coffee Table</option>
+                </select>
+              </div>
+              <div class="form-field form-field--full">
+                <label class="form-label" for="res-notes">Special Requests (Optional)</label>
+                <input class="form-input" id="res-notes" name="notes" type="text" placeholder="Birthday dessert, power outlet near table, quiet corner..." />
+              </div>
+              <div class="form-field form-field--full">
+                <button type="submit" class="stamp-btn stamp-btn--lg">Confirm Table Reservation</button>
+              </div>
+            </form>
+
+            <div class="booking-confirmation" data-reserve-confirmation role="status" aria-live="polite"></div>
+
+            <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border-hairline);">
+              <h2 class="editorial-h3" style="margin-bottom:10px;">Your Saved Bookings</h2>
+              <div id="saved-reservations-list"></div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <iframe
+              class="map-embed-frame"
+              title="Map of Chelvies Coffee Civil Lines, Jhansi"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=78.5560%2C25.4380%2C78.5820%2C25.4580&amp;layer=mapnik&amp;marker=25.4484%2C78.5685">
+            </iframe>
+
+            <div class="visit-detail-list">
+              <div class="visit-detail-item">
+                <span class="mono-label">Address</span>
+                <span class="editorial-body">1st Floor, Rameshwaram Corporate Tower, Commercial Block, Opposite Indian Bank, Civil Lines, Jhansi (Near Manik Chowk)</span>
+              </div>
+              <div class="visit-detail-item">
+                <span class="mono-label">Opening Hours</span>
+                <span class="editorial-body">Monday – Sunday: 11:00 AM – 12:00 AM · Busiest 4:00 PM – 11:00 PM</span>
+              </div>
+              <div class="visit-detail-item">
+                <span class="mono-label">Parking Advisory</span>
+                <span class="editorial-body">Parking is not available inside Rameshwaram Corporate Tower. Please plan for nearby Civil Lines street parking or cab drop-off.</span>
+              </div>
+              <div class="visit-detail-item">
+                <span class="mono-label">Direct Phone</span>
+                <span class="editorial-body"><a href="tel:+916307035623" style="text-decoration:underline;text-underline-offset:3px;">063070 35623</a></span>
+              </div>
+            </div>
+
+            <div class="visit-cta-stack">
+              <a href="https://www.google.com/maps/search/?api=1&query=Chelvies+Coffee+Rameshwaram+Corporate+Tower+Civil+Lines+Jhansi" target="_blank" rel="noopener noreferrer" class="stamp-btn">Get Directions</a>
+              <a href="https://www.zomato.com/jhansi/chelvies-coffee-civil-lines" target="_blank" rel="noopener noreferrer" class="stamp-btn stamp-btn--outline">Zomato Listing</a>
+              <a href="https://www.instagram.com/chelviescoffee.jhansi/" target="_blank" rel="noopener noreferrer" class="stamp-btn stamp-btn--outline">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="site-container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-newsletter-copy">Join our mailing list and be the first to know about seasonal pours, fresh bakes, and Civil Lines evenings.</p>
+            <form class="footer-newsletter-form" id="footer-newsletter-form" novalidate>
+              <label for="footer-newsletter-email" class="sr-only">Email Address</label>
+              <input type="email" id="footer-newsletter-email" class="footer-newsletter-input" placeholder="Email Address" required />
+              <button type="submit" class="footer-newsletter-submit">Submit</button>
+            </form>
+            <p class="footer-newsletter-msg" id="footer-newsletter-msg" role="status" aria-live="polite"></p>
+          </div>
+          <div>
+            <span class="footer-col-label">Contact</span>
+            <p class="footer-contact-text">
+              1st Floor, Rameshwaram Corporate Tower<br />
+              Opposite Indian Bank, Civil Lines, Jhansi<br />
+              Daily 11:00 AM – 12:00 AM · <a href="tel:+916307035623" class="footer-link">063070 35623</a>
+            </p>
+          </div>
+          <div>
+            <span class="footer-col-label">Site Map</span>
+            <ul class="footer-link-list">
+              <li><a href="../index.html" class="footer-link">Home</a></li>
+              <li><a href="menu.html" class="footer-link">Menu &amp; Order</a></li>
+              <li><a href="about.html" class="footer-link">Our Story</a></li>
+              <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+              <li><a href="reserve.html" class="footer-link">Reserve a Table</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom-row">
+          <a href="#top" class="back-to-top" data-back-to-top aria-label="Back to top">
+            <span class="back-to-top__text" aria-hidden="true">Back to Top</span>
+            <img src="../assets/icons/doodle-back-to-top.svg" alt="" class="back-to-top__art" aria-hidden="true" />
+          </a>
+          <img src="../assets/icons/monogram-cc.svg" alt="Chelvies Coffee Jhansi monogram" class="footer-monogram" />
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      Copyright Chelvies Coffee | Jhansi 2026 · Civil Lines, Jhansi · A Specialty Coffee House &amp; Native French Bakery
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="order-drawer" id="order-drawer" aria-hidden="true" aria-label="Order bag">
+    <div class="order-drawer__head">
+      <h2 class="editorial-h3">Your Order Bag</h2>
+      <button type="button" class="stamp-btn stamp-btn--outline" data-close-bag aria-label="Close order bag">Close</button>
+    </div>
+    <div class="order-drawer__body">
+      <div id="order-bag-empty">
+        <p class="editorial-body">Your bag is empty. Visit our Menu to add drinks and pastries.</p>
+        <div style="margin-top:14px;"><a href="menu.html" class="stamp-btn">Go to Menu</a></div>
+      </div>
+      <div id="order-bag-items"></div>
+      <div class="booking-confirmation" id="bag-order-receipt" role="status" aria-live="polite"></div>
+    </div>
+    <div class="order-drawer__foot">
+      <div id="order-bag-summary" hidden>
+        <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span class="mono-label">Subtotal</span><span class="menu-item-price" id="bag-subtotal">₹0</span></div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span class="mono-label">GST (5%)</span><span class="menu-item-price" id="bag-gst">₹0</span></div>
+        <div style="display:flex;justify-content:space-between;padding-top:8px;border-top:1px solid var(--border-hairline);"><span class="kicker-grotesk">Total</span><span class="kicker-grotesk tabular-nums" id="bag-total">₹0</span></div>
+      </div>
+      <form id="bag-checkout-form" hidden novalidate style="display:flex;flex-direction:column;gap:10px;">
+        <input type="text" id="bag-customer-name" class="form-input" placeholder="Your Name" aria-label="Your Name" required />
+        <input type="tel" id="bag-customer-phone" class="form-input" placeholder="10-Digit Mobile Number" aria-label="Mobile Number" required />
+        <select id="bag-fulfillment-mode" class="form-select" aria-label="Order Mode">
+          <option value="Counter Pickup">Counter Pickup (Civil Lines)</option>
+          <option value="Dine-In Pre-Order">Dine-In Pre-Order</option>
+        </select>
+        <span class="form-error" id="bag-checkout-error"></span>
+        <button type="submit" class="stamp-btn stamp-btn--lg" style="width:100%;">Place Pickup Order</button>
+      </form>
+    </div>
+  </aside>
+
+  <script src="../js/data.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/reserve.js" defer></script>
+</body>
+</html>
